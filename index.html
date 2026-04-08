@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pemar | The Curated Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#004f53",
+              "on-primary-container": "#fffbff",
+              "surface-bright": "#fbf9f6",
+              "on-error": "#ffffff",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#ffe089",
+              "primary-container": "#9050eb",
+              "inverse-primary": "#d6baff",
+              "surface-tint": "#7835d3",
+              "tertiary-fixed": "#81f4fc",
+              "on-tertiary-fixed": "#002022",
+              "on-primary-fixed-variant": "#5f0bba",
+              "on-surface": "#1b1c1a",
+              "on-primary": "#ffffff",
+              "on-surface-variant": "#4b4454",
+              "on-tertiary-container": "#f4ffff",
+              "primary": "#7632d0",
+              "on-primary-fixed": "#280056",
+              "tertiary": "#00666c",
+              "secondary-fixed-dim": "#e9c34e",
+              "on-background": "#1b1c1a",
+              "surface-container-low": "#f5f3f0",
+              "primary-fixed": "#eddcff",
+              "tertiary-fixed-dim": "#63d7df",
+              "surface-dim": "#dbdad7",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "inverse-on-surface": "#f2f0ed",
+              "surface-container-lowest": "#ffffff",
+              "outline-variant": "#cdc3d6",
+              "tertiary-container": "#008188",
+              "on-secondary-fixed": "#241a00",
+              "surface-container": "#efeeeb",
+              "secondary": "#745b00",
+              "surface-container-highest": "#e4e2df",
+              "surface-container-high": "#eae8e5",
+              "inverse-surface": "#30312f",
+              "on-secondary-container": "#745c00",
+              "surface": "#fbf9f6",
+              "secondary-container": "#fed65f",
+              "outline": "#7c7485",
+              "primary-fixed-dim": "#d6baff",
+              "on-secondary-fixed-variant": "#574400",
+              "background": "#fbf9f6",
+              "surface-variant": "#e4e2df",
+              "error-container": "#ffdad6"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fbf9f6; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f6]/70 backdrop-blur-xl transition-all">
+<div class="flex justify-between items-center px-6 py-4 max-w-screen-2xl mx-auto">
+<button class="text-[#7632d0]">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="flex items-center gap-2">
+<img alt="Pemar Logo" class="h-8 w-auto" data-alt="Minimalist elegant logo for Pemar featuring refined typography and a subtle artistic emblem in soft purple" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuzCMYhsdYbjGPS2MYnnjDWIbritIKAHAR6MrRPWdwg9yNnCRX7BkuMRvj99U6kNZOkUI_xj1up4576k3YpG4WmF0rPzz7vizw1pgpTVimhsjJ0UbZqRBkEVnxzcyA_R3TiXZLDxvxD6SWonj9XCUDk-UQAkLmtSSidk4BUTKvdE596aCbH3vfEThtXhmfRsvpn5AE2Uq2WFh2qe7bRX_2trnFeOYWEos8rTvvcNJiAXUkHuozRwZS7yKjGqtVoh9eEJ8FRcS-LTg"/>
+<span class="text-2xl font-serif italic tracking-tight text-[#7632d0]">Pemar</span>
+</div>
+<button class="text-[#7632d0]">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative min-h-[751px] flex items-center overflow-hidden bg-surface">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-80" data-alt="Soft focused lifestyle image of a serene morning light hitting a woven Vietnamese basket in a modern luxury home interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkGlz6khfk40_JdGo9HKK8cHxHKxpoaktBEIUixsk46XhRPnzMVKZKuz9J1t-vMyeXYJ3-y5VU8iYBmDJq51B1jqCIOB-JE-ruItYxzk_YwJOeJ2EyBuRS1Hcw7L3iJrzsYrBI_3yGU3HQqEH5pewaCr3T88o6UXo_0U3wC1d9uqIPVcRCpsVXQyoK_JTEkzX8iU0nG1A4YEgHv8Y9l-8QItmIxw15SljSOu_ghuc7GGWphp7nPUReAndKOKhVzqQkKM9JZBwk_Yk"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-6 py-20 max-w-xl">
+<h1 class="text-5xl md:text-7xl font-serif text-primary leading-[1.1] mb-8">
+                    Artisan Vietnamese Craftsmanship Delivered to Your Doorstep
+                </h1>
+<p class="text-on-surface-variant text-lg font-light tracking-wide mb-10 max-w-md">
+                    Bridging traditional heritage and modern luxury through curated handmade treasures from Vietnam.
+                </p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 rounded-full font-label tracking-widest text-sm font-semibold uppercase shadow-xl active:scale-95 transition-all">
+                    Explore Collection
+                </button>
+</div>
+</section>
+<!-- Featured Collection (Asymmetric Bento Grid) -->
+<section class="py-24 px-6 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+<div>
+<span class="text-secondary font-label uppercase tracking-widest text-xs font-bold mb-2 block">Curation 01</span>
+<h2 class="text-4xl font-serif text-on-surface">The Seasonal Edit</h2>
+</div>
+<p class="text-on-surface-variant max-w-xs font-light">Meticulously sourced, one-of-a-kind pieces that bring a soul to your living space.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<!-- Product 1: Woven Baskets -->
+<div class="col-span-2 md:col-span-2 group">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded-lg mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of hand-woven seagrass baskets with intricate geometric patterns in natural earth tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADRar4DEwjzJWrDNzUkP3hqobrQ6pLmG5PzA3CcizQcbLVfy6HBXQmrhhnxKvW18Igk8YNStmZyxTaFKCvfToyDcWZ8IwfQm4XXaK0SnOWVDYiD3I7EyTOAAOcjgU6L-dGWq4pwjQAY4asgL5bIYx2GJ_3mrJCvwOECyCTnCZDXDSHUHuYnHoA0Ex_hkDKSjVzsgrPrk_AHM5pn5R4H3k_-Xx1aONriES3qSdj0C83olj2UZHvguhX0AvzdVgi4ynEnr7dqcLtDTk"/>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">New Arrival</span>
+</div>
+<h3 class="font-serif text-xl mb-1">Hand-Woven Seagrass Set</h3>
+<p class="text-tertiary font-label text-sm">$120.00</p>
+</div>
+<!-- Product 2: Silk Scarf -->
+<div class="col-span-1 group">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden rounded-lg mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Detail of a luxurious hand-dyed Vietnamese silk scarf with vibrant floral patterns and soft sheen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYYeECEXEJPjvRwLTzby_zQZCvcsA9ST2NJZSGrpqckPGpnlYjMSIxCIJ1ekjfCTbT8V6KiWgrSzta37vNmAJou6stwEBTaXaO6py0_t4azZkEFxArGI_4MPxD-mHh-dKDspYlVSwHRTB1URGiUefB3b1eIQo2oUDxDGh6I4PU4K5cveNF7mbXBeVyzuZl93KH_pZOJdkvL1_rXjll4qAerbcmm46okeaR1OrUYgqesxMIBiHMxyRNMcJSUKuE2yQXuod0M0EFYYY"/>
+</div>
+<h3 class="font-serif text-lg mb-1">Ha Dong Silk Wrap</h3>
+<p class="text-tertiary font-label text-sm">$85.00</p>
+</div>
+<!-- Product 3: Ceramic Vase -->
+<div class="col-span-1 group translate-y-8">
+<div class="aspect-[3/4] bg-surface-container-low overflow-hidden rounded-lg mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Artistic high-quality photograph of a beautiful handcrafted Vietnamese ceramic vase with an elegant minimalist aesthetic, suitable for a premium home interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkUrsBXUpjC5gxwrYPAHAVeBdLfylxbXH7jmt6VKl9culeEv0YCkP907FnpeuE-EwBpKU_3znaKn54_Iy3E0sVRFpwG2gaa2U5iN3oqWB7b0NiP1uPXeuCkPkK6WyG3JI5p9ClLYeyw8zx-urdGxT648L0X9Hs3wcJu3ljom4mHNvwBQ3nTp-hCDpSRoQgHqkwIEt6MeIMA-d8Kagl4Pq-ozbPNucH5LK50_BLfKSc5zl-fX_VNm3stkCm0spCmp4qpQw7peDcP9o"/>
+</div>
+<h3 class="font-serif text-lg mb-1">Bat Trang Celadon Vase</h3>
+<p class="text-tertiary font-label text-sm">$64.00</p>
+</div>
+<!-- Product 4: Bamboo Tray -->
+<div class="col-span-2 group">
+<div class="aspect-[16/9] bg-surface-container-low overflow-hidden rounded-lg mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Wide shot of a set of lacquerware trays with intricate mother-of-pearl inlay reflecting soft gallery lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnxAKrn04utDTDkHaI5gzNfYIpJi8He5CBOTvBEo2vuSZoqW-GKbLjN5iGJdyofQWM556HE8SBWusUOTExLHpQrXm_bBcM7Zwr6uCar8gpQ8JCWRzrtbpcmV9x1G0UhOjxzmq_gprYhfXXzkdeSMQ8HcyXIEPGjJujBbG970r9O2sVc_XsEdLIAV2BHWsuuudGKAyEAgXdefAWPqftK3FPPoegLfqQNu-h1dolCjv-ib4N9mJyKuaxgDeze762hTJVKxDpTuPkCb8"/>
+</div>
+<h3 class="font-serif text-xl mb-1">Lacquerware Inlay Tray</h3>
+<p class="text-tertiary font-label text-sm">$145.00</p>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="bg-surface-container-low py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+<div class="relative order-2 md:order-1">
+<div class="aspect-[4/5] overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="Authentic portrait of a Vietnamese elderly artisan woman skillfully weaving with natural bamboo fibers in a sun-drenched courtyard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABWuGjILHmyLY9vi_2dJXIDuDFLvhPnCYru0egFm-7pbKcAD8UsYlVGuPmbGPUuoNyWwfScQN_-4ygHDaAsqbeAF4Pft8vGUsyZmF0_STY4JTbwxHPs3OwaQ_0wiMWLw5felu0wOC841KAKEf0XBM3V3VLAC0BbA5_P6RUKRePH97OF9sVcPSKpMd_RbNjkv5q7SeLjde1kXYAzi9o-ZJPaaMsZ-1ofT5f6uvFV8swYEUGmGf7NbHWXJgHzySLyrXnyxoEis7Q8g8"/>
+</div>
+<div class="absolute -bottom-10 -right-10 bg-surface p-8 shadow-2xl max-w-[280px] rounded-lg hidden md:block">
+<p class="font-serif italic text-primary text-xl leading-relaxed">"Every thread tells a story of survival, beauty, and ancestral wisdom."</p>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<span class="text-primary font-label uppercase tracking-widest text-xs font-bold mb-4 block">The Makers</span>
+<h2 class="text-5xl font-serif mb-8 text-on-surface">The Hands Behind the Craft</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8 font-light">
+                        At Pemar, we don't just sell products; we preserve traditions. We work directly with master artisans across Vietnam—from the silk weavers of Ha Dong to the ceramicists of Bat Trang—ensuring fair wages and sustainable livelihoods for the generations of makers who hold these ancient skills.
+                    </p>
+<div class="flex items-center gap-6">
+<div class="h-px bg-outline-variant flex-1"></div>
+<a class="text-primary font-bold font-label uppercase text-sm tracking-widest hover:opacity-70 transition-opacity" href="#">Meet the Artisans</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Section (Tonal Shift Grid) -->
+<section class="py-24 px-6 bg-surface">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center p-8 bg-surface-container-lowest rounded-xl">
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="public">public</span>
+<h4 class="font-serif text-xl mb-4">Global Shipping</h4>
+<p class="text-on-surface-variant text-sm font-light">Seamlessly delivered from the artisan villages of Vietnam to your home in the US.</p>
+</div>
+<div class="text-center p-8 bg-surface-container-lowest rounded-xl">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6" data-icon="history_edu" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<h4 class="font-serif text-xl mb-4">Masterfully Handmade</h4>
+<p class="text-on-surface-variant text-sm font-light">Each piece is uniquely crafted by hand, carrying the slight imperfections of human touch.</p>
+</div>
+<div class="text-center p-8 bg-surface-container-lowest rounded-xl">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-6" data-icon="eco">eco</span>
+<h4 class="font-serif text-xl mb-4">Radically Sustainable</h4>
+<p class="text-on-surface-variant text-sm font-light">Using locally sourced bamboo, silk, and clay to minimize our environmental footprint.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface-container-high relative overflow-hidden">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<div class="flex justify-center mb-10">
+<div class="flex gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-3xl font-serif italic text-on-surface leading-snug mb-10">
+                    "The quality of the silk scarf I ordered is beyond anything I've found in US boutiques. You can feel the weight of the history and the care in every fiber."
+                </p>
+<div class="flex flex-col items-center">
+<div class="w-12 h-12 rounded-full bg-outline-variant mb-4 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Headshot of a sophisticated woman in her 50s smiling softly, professional photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjtWOFNRp1OVDg-B_NTYaQ8xhl-sPio_SyfAB2BlK6293czmy8LYAShZzIJ5Rwd45AQQg7IdmfGzoZl2cmnTPuy6FFJYEXV3ZFZbCb9b9ArSpmM18uSd7NLRKImxo5YwyyVSJz_n_O5kvxxGNjCQTK50zG0fR9oRSBFjSJF8YFh2auWYstwqQYEsys_9ONZzBNKb5_4WUNH0x3CcBk25YOvGRrM5-UZspDAeNk8SLRYjwPbttvhnAOGxkyhuFYtosXedlWNiDBVfg"/>
+</div>
+<span class="font-label font-bold text-sm uppercase tracking-widest text-primary">Eleanor M.</span>
+<span class="text-xs text-on-surface-variant tracking-wide mt-1">Chicago, Illinois</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f5f3f0] py-20 px-8 mt-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 max-w-7xl mx-auto">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-2">
+<img alt="Pemar Logo" class="h-6 w-auto" data-alt="Small elegant brand logo for Pemar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1Bj5P3JMW8wszKKL9T-YJx732Nd0VqXLsB6zz6IH87m5h8kpLbKlGXWAjReA5sg-jBluYWicwX2GHuI6pmdSPlNlPfcqnMxkCAlt3eTDZ_BVrOKMu5ia0u1QtRl-ImURCMBkvYAhvoMguLR3rElJak72V7fAc_DAGEqZXOvgd8ZjzVxeGVgB2QWLUPGtqUoKpwAXHrxP9WI0s3SdSeGrFW1ozsqx6ixNYvYXVqnJ4nyxF-mJjrfTTe4ZMLCN0d5lbsp0Wl5eqFHY"/>
+<span class="font-serif text-xl text-[#7632d0]">Pemar</span>
+</div>
+<p class="text-stone-500 font-body text-sm leading-relaxed max-w-xs">
+                    Curating the finest Vietnamese craftsmanship for the modern American home. A celebration of soul, heritage, and sustainable beauty.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<h5 class="text-on-surface font-label font-bold text-xs uppercase tracking-[0.2em] mb-2">Shop</h5>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">New Arrivals</a>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Home Decor</a>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Textiles</a>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Gifts</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-on-surface font-label font-bold text-xs uppercase tracking-[0.2em] mb-2">Support</h5>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Shipping &amp; Returns</a>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Contact Us</a>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-[#7632d0] transition-colors text-sm" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h5 class="text-on-surface font-label font-bold text-xs uppercase tracking-[0.2em]">The Curator’s Journal</h5>
+<div class="flex">
+<input class="bg-surface-container-high border-none rounded-l-full px-6 py-3 w-full text-sm focus:ring-1 focus:ring-primary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-r-full font-label text-xs uppercase font-bold tracking-widest">Join</button>
+</div>
+<div class="flex gap-4">
+<a class="text-stone-400 hover:text-primary transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="text-stone-400 hover:text-primary transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-stone-200 text-center">
+<p class="text-stone-500 font-label text-sm tracking-wide">© 2024 Pemar. Crafted with Soul.</p>
+</div>
+</footer>
+<!-- Floating Navigation for Mobile focused UI -->
+<nav class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 bg-surface/80 backdrop-blur-xl px-6 py-4 rounded-full shadow-2xl z-50 flex gap-8 items-center border border-outline-variant/10">
+<button class="text-[#7632d0] font-bold border-b border-[#7632d0] flex flex-col items-center">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] uppercase tracking-tighter mt-1">Heritage</span>
+</button>
+<button class="text-stone-500 flex flex-col items-center">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="text-[10px] uppercase tracking-tighter mt-1">Story</span>
+</button>
+<button class="text-stone-500 flex flex-col items-center">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+<span class="text-[10px] uppercase tracking-tighter mt-1">Ethos</span>
+</button>
+<button class="text-stone-500 flex flex-col items-center">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+<span class="text-[10px] uppercase tracking-tighter mt-1">Shipping</span>
+</button>
+</nav>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="chatbot.css">
+    
+    <!-- Pemar Chatbot UI -->
+    <div id="pemar-chatbot-container">
+        <div id="chatbot-toggle" onclick="toggleChat()">
+            <span class="material-symbols-outlined" style="font-size: 32px;">smart_toy</span>
+        </div>
+        
+        <div id="chat-window">
+            <div class="chat-header">
+                <div class="bot-info">
+                    <div class="status-dot"></div>
+                    <span style="font-weight: 700; color: #7632d0;">PEMAR Support</span>
+                </div>
+                <div style="display: flex; gap: 12px; align-items: center;">
+                    <button class="refresh-btn" onclick="refreshChat()" style="background:none; border:none; cursor:pointer; color:#7632d0; display:flex; padding:0;">
+                        <span class="material-symbols-outlined" style="font-size: 20px;">refresh</span>
+                    </button>
+                    <button onclick="toggleChat()" style="background:none; border:none; cursor:pointer; color:#666; display:flex; padding:0;">
+                        <span class="material-symbols-outlined" style="font-size: 20px;">close</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div id="chat-messages"></div>
+            
+            <div id="typing-indicator" class="typing">
+                <span style="margin-right: 4px;">Đang nhập</span>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Hỏi tôi bất cứ điều gì...">
+                <button onclick="sendMessage()" style="background:var(--primary-color); border:none; color:white; width:40px; height:40px; border-radius:50%; cursor:pointer; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+                    <span class="material-symbols-outlined" style="font-size: 20px;">send</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body></html>

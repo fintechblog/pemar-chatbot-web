@@ -1,0 +1,197 @@
+/* chatbot.css */
+:root {
+    --primary-color: #7632d0;
+    --accent-color: #9050eb;
+    --bg-glass: rgba(255, 255, 255, 0.7);
+}
+
+#pemar-chatbot-container {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* Floating Button */
+#chatbot-toggle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(118, 50, 208, 0.4);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#chatbot-toggle:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Chat Window */
+#chat-window {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    width: 380px;
+    height: 550px;
+    background: var(--bg-glass);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header */
+.chat-header {
+    background: rgba(118, 50, 208, 0.1);
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.bot-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    position: relative;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.5); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Messages Area */
+#chat-messages {
+    flex: 1;
+    padding: 16px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    max-width: 85%;
+    padding: 10px 14px;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+    word-wrap: break-word;
+}
+
+.bot-msg {
+    background: white;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+    color: #1b1c1a;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.user-msg {
+    background: var(--primary-color);
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+/* Markdown Styling */
+.chat-markdown p { margin-bottom: 8px; line-height: 1.6; }
+.chat-markdown p:last-child { margin-bottom: 0; }
+.chat-markdown ul, .chat-markdown ol { padding-left: 20px; margin-bottom: 8px; }
+.chat-markdown li { margin-bottom: 4px; }
+.chat-markdown strong { color: var(--primary-color); font-weight: 700; }
+.chat-markdown code { 
+    background: #2d2d2d; 
+    color: #f8f8f2; 
+    padding: 2px 4px; 
+    border-radius: 4px; 
+    font-family: monospace; 
+    font-size: 0.9em;
+}
+.chat-markdown blockquote {
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+    color: #666;
+    margin: 8px 0;
+    font-style: italic;
+}
+
+/* Reset Spin */
+.spin { animation: rotate 0.5s linear; }
+@keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+/* Input Area */
+.chat-input-area {
+    padding: 16px;
+    display: flex;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#user-input {
+    flex: 1;
+    background: white;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 10px 16px;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+}
+
+#user-input:focus {
+    border-color: var(--primary-color);
+}
+
+/* Typing Indicator */
+.typing { 
+    font-size: 12px; 
+    color: #666; 
+    padding: 0 16px 10px; 
+    display: none; 
+    align-items: center;
+    gap: 4px;
+}
+
+.dot {
+    width: 4px;
+    height: 4px;
+    background: #666;
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.dot:nth-child(1) { animation-delay: -0.32s; }
+.dot:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); }
+    40% { transform: scale(1.0); }
+}
